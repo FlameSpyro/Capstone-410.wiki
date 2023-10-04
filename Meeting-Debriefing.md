@@ -1,0 +1,6 @@
+# Debriefing Summary
+* While the meetings were supposed to be a demonstration of what we have so far, it coincided with a meeting I had specifically for the guidance of where to really go with my security onion capstone. Before the meeting I had the mindset of installing security onion on a external clients network. However the meeting gave better footing overall. The main issue that was within my capstone is that not only would I need to go through the process of finding an external client I would also need to convince them to give me the keys to their entire network in order to install the software.
+
+* Instead, Eastman pitched a good reworking of the topic being working with an internal client instead. I am currently in the process of reaching out to a potential internal client Joe Eastman mentioned and that's the path to go from there. As for the ethical hacking demonstration, I was advised to talk to Mackenzie of what the process would contain. This process would involve picking an exploit and creating an environment that is vulnerable to this exploit.
+
+* Overall, this was a very good eye opening in showing I truly do have something with the security onion idea. In the end if this doesn't work the ethical hacking is just as good to tackle.
