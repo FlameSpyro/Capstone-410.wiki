@@ -1,4 +1,4 @@
-Welcome to the Capstone-410 wiki!
+Welcome to the Security Onion Project Wiki!
 
 | Table of Contents  |
 | ------------- | 
